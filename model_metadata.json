@@ -1,0 +1,19 @@
+{
+  "selected_model": "EfficientNetB0",
+  "class_names": [
+    "Bacterial leaf blight",
+    "Brown spot",
+    "Leaf smut"
+  ],
+  "image_size": [
+    224,
+    224
+  ],
+  "seed": 42,
+  "test_accuracy": 0.9444444444444444,
+  "test_macro_precision": 0.9523809523809524,
+  "test_macro_recall": 0.9444444444444445,
+  "test_macro_f1": 0.9440559440559441,
+  "test_macro_roc_auc_ovr": 0.9444444444444443,
+  "note": "Research prototype. Validate on larger independent field data before deployment."
+}
